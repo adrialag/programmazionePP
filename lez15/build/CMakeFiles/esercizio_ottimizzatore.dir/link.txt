@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -fsanitize=address CMakeFiles/esercizio_ottimizzatore.dir/esercizio_ottimizzatore.cpp.o -o esercizio_ottimizzatore

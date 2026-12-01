@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -fsanitize=address CMakeFiles/capacita.dir/capacita.cpp.o -o capacita

@@ -1,0 +1,5 @@
+/home/sir16/fisica/programmazionePP/lez15/build/CMakeFiles/magici.dir
+/home/sir16/fisica/programmazionePP/lez15/build/CMakeFiles/enum_class.dir
+/home/sir16/fisica/programmazionePP/lez15/build/CMakeFiles/esercizio_ottimizzatore.dir
+/home/sir16/fisica/programmazionePP/lez15/build/CMakeFiles/edit_cache.dir
+/home/sir16/fisica/programmazionePP/lez15/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,4 @@
+/home/sir16/fisica/programmazionePP/lez18/build/CMakeFiles/indici.dir
+/home/sir16/fisica/programmazionePP/lez18/build/CMakeFiles/capacita.dir
+/home/sir16/fisica/programmazionePP/lez18/build/CMakeFiles/edit_cache.dir
+/home/sir16/fisica/programmazionePP/lez18/build/CMakeFiles/rebuild_cache.dir

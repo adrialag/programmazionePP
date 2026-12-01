@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -fsanitize=address CMakeFiles/enum_class.dir/enum_class.cpp.o -o enum_class
