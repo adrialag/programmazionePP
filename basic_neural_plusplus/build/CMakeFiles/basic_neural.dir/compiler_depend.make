@@ -5,8 +5,11 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
   /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/activation_layers.hpp \
   /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/eigen_wrap.hpp \
   /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/layer.hpp \
+  /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/loss.hpp \
+  /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/optimizers.hpp \
   /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/parametricLayer.hpp \
   /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/randnumgen.hpp \
+  /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/schedulers.hpp \
   /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/sequential.hpp \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -791,10 +794,6 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
 
 /usr/include/eigen3/Eigen/Version:
 
-/usr/include/eigen3/Eigen/src/Core/Transpositions.h:
-
-/usr/include/eigen3/Eigen/LU:
-
 /usr/include/eigen3/Eigen/Jacobi:
 
 /usr/include/eigen3/Eigen/Dense:
@@ -845,15 +844,9 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
 
 /usr/include/c++/16/tr1/special_function_util.h:
 
-/usr/include/c++/16/bits/hash_bytes.h:
+/usr/include/c++/16/tr1/modified_bessel_func.tcc:
 
-/usr/include/eigen3/Eigen/src/Eigenvalues/Tridiagonalization.h:
-
-/usr/include/eigen3/Eigen/src/Core/VectorwiseOp.h:
-
-/usr/include/c++/16/bits/utility.h:
-
-/usr/include/c++/16/bits/functexcept.h:
+/usr/include/c++/16/tr1/legendre_function.tcc:
 
 /usr/include/c++/16/bits/exception_ptr.h:
 
@@ -866,6 +859,14 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
 /usr/include/c++/16/system_error:
 
 /usr/include/bits/pthreadtypes-arch.h:
+
+/usr/include/c++/16/bits/hash_bytes.h:
+
+/usr/include/eigen3/Eigen/src/Eigenvalues/Tridiagonalization.h:
+
+/usr/include/eigen3/Eigen/src/Core/VectorwiseOp.h:
+
+/usr/include/c++/16/bits/utility.h:
 
 /usr/include/bits/types/struct_sched_param.h:
 
@@ -971,12 +972,6 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
 
 /usr/include/c++/16/bits/memory_resource.h:
 
-/usr/include/eigen3/Eigen/src/Geometry/AngleAxis.h:
-
-/usr/include/bits/types/mbstate_t.h:
-
-/usr/include/c++/16/tr1/modified_bessel_func.tcc:
-
 /usr/include/bits/types/locale_t.h:
 
 /usr/include/ctype.h:
@@ -1051,6 +1046,10 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
 
 /usr/include/bits/mathcalls-macros.h:
 
+/home/sir16/Fisica/programmazionePP/basic_neural_plusplus/loss.hpp:
+
+/usr/include/c++/16/bits/locale_facets.tcc:
+
 /usr/include/bits/time.h:
 
 /usr/include/asm/posix_types.h:
@@ -1060,16 +1059,6 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
 /usr/include/c++/16/clocale:
 
 /usr/include/asm-generic/errno-base.h:
-
-/usr/include/eigen3/Eigen/src/Core/arch/SSE/Reductions.h:
-
-/usr/include/c++/16/bits/exception_defines.h:
-
-/usr/include/eigen3/Eigen/src/Householder/HouseholderSequence.h:
-
-/usr/include/c++/16/bits/vector.tcc:
-
-/usr/include/bits/floatn.h:
 
 /usr/include/eigen3/Eigen/src/Core/Ref.h:
 
@@ -1094,6 +1083,46 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
 /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/main.cpp:
 
 /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/layer.hpp:
+
+/usr/include/eigen3/Eigen/src/Geometry/AngleAxis.h:
+
+/usr/include/bits/types/mbstate_t.h:
+
+/usr/include/eigen3/Eigen/src/Core/Transpositions.h:
+
+/usr/include/eigen3/Eigen/LU:
+
+/home/sir16/Fisica/programmazionePP/basic_neural_plusplus/optimizers.hpp:
+
+/usr/include/bits/waitstatus.h:
+
+/usr/include/bits/wchar.h:
+
+/usr/include/bits/types/struct___jmp_buf_tag.h:
+
+/usr/include/eigen3/Eigen/src/Core/CwiseTernaryOp.h:
+
+/usr/include/c++/16/numeric:
+
+/usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++config.h:
+
+/home/sir16/Fisica/programmazionePP/basic_neural_plusplus/activation_layers.hpp:
+
+/usr/include/bits/setjmp.h:
+
+/home/sir16/Fisica/programmazionePP/basic_neural_plusplus/schedulers.hpp:
+
+/usr/include/bits/uio_lim.h:
+
+/usr/include/bits/math-vector.h:
+
+/usr/include/c++/16/bits/istream.tcc:
+
+/usr/include/eigen3/Eigen/src/Geometry/Hyperplane.h:
+
+/usr/include/c++/16/cerrno:
+
+/usr/include/c++/16/complex:
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h:
 
@@ -1123,23 +1152,23 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
 
 /usr/include/c++/16/bits/hashtable.h:
 
+/usr/include/c++/16/bits/cxxabi_init_exception.h:
+
 /usr/include/eigen3/Eigen/src/Jacobi/InternalHeaderCheck.h:
 
 /usr/include/bits/posix2_lim.h:
 
 /usr/include/bits/fp-logb.h:
 
-/usr/include/c++/16/bits/cxxabi_init_exception.h:
+/usr/include/eigen3/Eigen/src/Core/arch/SSE/Reductions.h:
 
-/usr/include/c++/16/bits/istream.tcc:
+/usr/include/c++/16/bits/exception_defines.h:
 
-/usr/include/eigen3/Eigen/src/Geometry/Hyperplane.h:
+/usr/include/eigen3/Eigen/src/Householder/HouseholderSequence.h:
 
-/usr/include/c++/16/cerrno:
+/usr/include/c++/16/bits/vector.tcc:
 
-/usr/include/c++/16/complex:
-
-/usr/include/c++/16/bits/functional_hash.h:
+/usr/include/bits/floatn.h:
 
 /usr/include/c++/16/bits/ptr_traits.h:
 
@@ -1149,9 +1178,15 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
 
 /usr/include/c++/16/bits/ios_base.h:
 
-/usr/include/bits/uio_lim.h:
+/usr/include/bits/types/time_t.h:
 
-/usr/include/bits/math-vector.h:
+/usr/include/c++/16/unordered_map:
+
+/usr/include/c++/16/bits/localefwd.h:
+
+/usr/include/c++/16/bits/ostream.tcc:
+
+/usr/include/c++/16/bits/shared_ptr_atomic.h:
 
 /usr/include/bits/types/timer_t.h:
 
@@ -1201,22 +1236,6 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
 
 /usr/include/c++/16/streambuf:
 
-/usr/include/bits/waitstatus.h:
-
-/usr/include/bits/wchar.h:
-
-/usr/include/bits/types/struct___jmp_buf_tag.h:
-
-/usr/include/eigen3/Eigen/src/Core/CwiseTernaryOp.h:
-
-/usr/include/c++/16/numeric:
-
-/usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++config.h:
-
-/home/sir16/Fisica/programmazionePP/basic_neural_plusplus/activation_layers.hpp:
-
-/usr/include/bits/setjmp.h:
-
 /usr/include/c++/16/tr1/poly_hermite.tcc:
 
 /usr/include/bits/types/error_t.h:
@@ -1231,15 +1250,9 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
 
 /usr/include/c++/16/bits/locale_classes.tcc:
 
-/usr/include/bits/types/time_t.h:
+/usr/include/c++/16/bits/functexcept.h:
 
-/usr/include/c++/16/unordered_map:
-
-/usr/include/c++/16/bits/localefwd.h:
-
-/usr/include/c++/16/bits/ostream.tcc:
-
-/usr/include/c++/16/bits/shared_ptr_atomic.h:
+/usr/include/c++/16/bits/functional_hash.h:
 
 /usr/include/bits/mathcalls-narrow.h:
 
@@ -1264,8 +1277,6 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
 /usr/include/bits/struct_mutex.h:
 
 /usr/include/c++/16/bits/locale_facets.h:
-
-/usr/include/c++/16/bits/locale_facets.tcc:
 
 /usr/include/c++/16/bits/move.h:
 
@@ -1566,5 +1577,3 @@ CMakeFiles/basic_neural.dir/main.cpp.o: /home/sir16/Fisica/programmazionePP/basi
 /usr/include/c++/16/bits/erase_if.h:
 
 /usr/include/c++/16/tr1/gamma.tcc:
-
-/usr/include/c++/16/tr1/legendre_function.tcc:

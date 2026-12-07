@@ -6,8 +6,11 @@ CMakeFiles/basic_neural.dir/main.cpp.o
  /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/activation_layers.hpp
  /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/eigen_wrap.hpp
  /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/layer.hpp
+ /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/loss.hpp
+ /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/optimizers.hpp
  /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/parametricLayer.hpp
  /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/randnumgen.hpp
+ /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/schedulers.hpp
  /home/sir16/Fisica/programmazionePP/basic_neural_plusplus/sequential.hpp
  /usr/include/alloca.h
  /usr/include/asm-generic/bitsperlong.h
