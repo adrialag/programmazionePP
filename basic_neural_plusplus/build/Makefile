@@ -129,30 +129,6 @@ basic_neural/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/basic_neural.dir/build.make CMakeFiles/basic_neural.dir/build
 .PHONY : basic_neural/fast
 
-activation_layers.o: activation_layers.cpp.o
-.PHONY : activation_layers.o
-
-# target to build an object file
-activation_layers.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/basic_neural.dir/build.make CMakeFiles/basic_neural.dir/activation_layers.cpp.o
-.PHONY : activation_layers.cpp.o
-
-activation_layers.i: activation_layers.cpp.i
-.PHONY : activation_layers.i
-
-# target to preprocess a source file
-activation_layers.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/basic_neural.dir/build.make CMakeFiles/basic_neural.dir/activation_layers.cpp.i
-.PHONY : activation_layers.cpp.i
-
-activation_layers.s: activation_layers.cpp.s
-.PHONY : activation_layers.s
-
-# target to generate assembly for a file
-activation_layers.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/basic_neural.dir/build.make CMakeFiles/basic_neural.dir/activation_layers.cpp.s
-.PHONY : activation_layers.cpp.s
-
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -177,54 +153,6 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/basic_neural.dir/build.make CMakeFiles/basic_neural.dir/main.cpp.s
 .PHONY : main.cpp.s
 
-parametricLayer.o: parametricLayer.cpp.o
-.PHONY : parametricLayer.o
-
-# target to build an object file
-parametricLayer.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/basic_neural.dir/build.make CMakeFiles/basic_neural.dir/parametricLayer.cpp.o
-.PHONY : parametricLayer.cpp.o
-
-parametricLayer.i: parametricLayer.cpp.i
-.PHONY : parametricLayer.i
-
-# target to preprocess a source file
-parametricLayer.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/basic_neural.dir/build.make CMakeFiles/basic_neural.dir/parametricLayer.cpp.i
-.PHONY : parametricLayer.cpp.i
-
-parametricLayer.s: parametricLayer.cpp.s
-.PHONY : parametricLayer.s
-
-# target to generate assembly for a file
-parametricLayer.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/basic_neural.dir/build.make CMakeFiles/basic_neural.dir/parametricLayer.cpp.s
-.PHONY : parametricLayer.cpp.s
-
-sequential.o: sequential.cpp.o
-.PHONY : sequential.o
-
-# target to build an object file
-sequential.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/basic_neural.dir/build.make CMakeFiles/basic_neural.dir/sequential.cpp.o
-.PHONY : sequential.cpp.o
-
-sequential.i: sequential.cpp.i
-.PHONY : sequential.i
-
-# target to preprocess a source file
-sequential.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/basic_neural.dir/build.make CMakeFiles/basic_neural.dir/sequential.cpp.i
-.PHONY : sequential.cpp.i
-
-sequential.s: sequential.cpp.s
-.PHONY : sequential.s
-
-# target to generate assembly for a file
-sequential.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/basic_neural.dir/build.make CMakeFiles/basic_neural.dir/sequential.cpp.s
-.PHONY : sequential.cpp.s
-
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -234,18 +162,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... basic_neural"
-	@echo "... activation_layers.o"
-	@echo "... activation_layers.i"
-	@echo "... activation_layers.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
-	@echo "... parametricLayer.o"
-	@echo "... parametricLayer.i"
-	@echo "... parametricLayer.s"
-	@echo "... sequential.o"
-	@echo "... sequential.i"
-	@echo "... sequential.s"
 .PHONY : help
 
 
